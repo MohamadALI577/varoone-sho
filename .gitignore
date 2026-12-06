@@ -1,0 +1,13 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Android packages and generated build artifacts
+*.apk
+*.aab
+.gradle/
+build/

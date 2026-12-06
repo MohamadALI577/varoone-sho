@@ -1,0 +1,28 @@
+{
+  "name": {
+    "fa": "وارونه شو! | مهمونی وارونه",
+    "en": "Varone Sho! | The Upside-Down Party"
+  },
+  "developer": {
+    "name": "GABAS Studio",
+    "name_fa": "استودیو گاباس",
+    "website": "https://gabas.ir/varone-sho"
+  },
+  "android_package_id": "com.gabasstudio.varonesho",
+  "latest_version_seen": "1.1.0",
+  "version_note": "Version shown on the store pages reviewed; check official listings for the current release.",
+  "platform": "Android",
+  "listed_size_mb": 29,
+  "store_listings": {
+    "cafebazaar": "https://cafebazaar.ir/app/com.gabasstudio.varonesho",
+    "myket": "https://myket.ir/app/com.gabasstudio.varonesho"
+  },
+  "game_modes": [
+    "Classic",
+    "Hot Bomb",
+    "Team",
+    "Hot Seat",
+    "Chaos"
+  ],
+  "repository_scope": "Unofficial informational documentation; no game source code or APK included."
+}
